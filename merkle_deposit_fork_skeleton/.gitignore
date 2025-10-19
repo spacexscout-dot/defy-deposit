@@ -1,0 +1,23 @@
+node_modules
+.env
+coverage
+coverage.json
+typechain
+typechain-types
+
+# Hardhat files
+cache
+artifacts
+
+# Keeper files
+keeper/dist
+keeper/.env
+keeper/db.json
+
+# IDE files
+.vscode
+.idea
+
+# Build files
+dist
+build

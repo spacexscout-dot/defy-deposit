@@ -1,0 +1,267 @@
+/* Main App Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #eaeaea;
+  margin-bottom: 30px;
+}
+
+.app-header h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.logout-button {
+  background-color: transparent;
+  border: 1px solid #e0e0e0;
+  color: #666;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.logout-button:hover {
+  background-color: #f5f5f5;
+}
+
+/* Auth Component Styles */
+.auth-container {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.auth-container h2 {
+  margin-bottom: 16px;
+  font-size: 24px;
+  color: #1a1a1a;
+}
+
+.auth-container p {
+  margin-bottom: 24px;
+  color: #666;
+}
+
+.google-signin-button {
+  background-color: #4285F4;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  transition: background-color 0.2s;
+}
+
+.google-signin-button:hover {
+  background-color: #3367D6;
+}
+
+.google-signin-button:disabled {
+  background-color: #A4A4A4;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #d32f2f;
+  margin-top: 16px;
+}
+
+/* Dashboard Styles */
+.dashboard {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.profile-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 16px;
+}
+
+.user-details h2 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.user-details p {
+  font-size: 14px;
+  color: #666;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.tabs button {
+  flex: 1;
+  background-color: transparent;
+  border: none;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tabs button.active {
+  color: #4285F4;
+  border-bottom: 2px solid #4285F4;
+}
+
+.tab-content {
+  padding: 24px;
+}
+
+/* Accounts Tab Styles */
+.account-section {
+  margin-bottom: 24px;
+}
+
+.account-section h3 {
+  font-size: 18px;
+  margin-bottom: 16px;
+  color: #1a1a1a;
+}
+
+.account-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.account-info {
+  flex: 1;
+}
+
+.account-info h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+  color: #1a1a1a;
+}
+
+.account-address {
+  font-family: monospace;
+  font-size: 14px;
+  color: #666;
+  word-break: break-all;
+}
+
+.copy-button {
+  background-color: transparent;
+  border: 1px solid #e0e0e0;
+  color: #666;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 12px;
+  transition: all 0.2s;
+}
+
+.copy-button:hover {
+  background-color: #f5f5f5;
+}
+
+/* Deposit Tab Styles */
+.deposit-tab h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.deposit-tab p {
+  margin-bottom: 24px;
+  color: #666;
+}
+
+.network-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.network-option {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #eaeaea;
+}
+
+.network-option h4 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+}
+
+.deposit-address {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 12px;
+  border-radius: 4px;
+  margin: 12px 0;
+}
+
+.deposit-address p {
+  font-family: monospace;
+  font-size: 14px;
+  color: #333;
+  margin: 0;
+  word-break: break-all;
+  flex: 1;
+}
+
+.help-text {
+  font-size: 14px;
+  color: #666;
+  margin-top: 12px;
+}
